@@ -1,0 +1,75 @@
+# Python
+*.py[cod]
+__pycache__/
+*.pyo
+*.pyd
+*.pyc
+.Python
+env/
+venv/
+.venv/
+backend/.venv/
+
+# Flask/Backend
+backend/*.sqlite3
+backend/__pycache__/
+backend/.pytest_cache/
+backend/*.egg-info/
+backend/*.egg
+backend/*.log
+backend/*.pot
+backend/*.pyc
+backend/instance/
+
+# Environment
+.env
+backend/.env
+
+# Model files and generated data
+backend/model/
+backend/uploads/
+backend/reports/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.turbo/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# VS Code
+.vscode/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build artifacts
+*.egg-info/
+*.eggs/
+dist/
+build/
+coverage/
+
+# Mac
+*.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Misc
+*.iml
+.idea/
